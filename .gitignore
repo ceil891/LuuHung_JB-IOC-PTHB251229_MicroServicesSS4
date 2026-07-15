@@ -1,0 +1,20 @@
+# Ignore Spring Boot application properties (which contain sensitive database credentials)
+**/src/main/resources/application.properties
+**/src/main/resources/application.yml
+
+# Ignore Maven build directories
+**/target/
+
+# Ignore IDE configuration files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Ignore compiled class files and packages
+*.class
+*.jar
+*.war
+*.ear

@@ -1,0 +1,10 @@
+# Ignore local application properties
+/src/main/resources/application.properties
+/src/main/resources/application.yml
+
+# Ignore Maven build directory
+/target/
+
+# Ignore IDE files
+/.idea/
+/*.iml
